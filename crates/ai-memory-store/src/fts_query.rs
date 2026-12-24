@@ -1431,6 +1431,7 @@ mod tests {
             "subtitle: x",
             "title:",
             "body:",
+            "title :",
             "title: OR alpha",
             "title :AND alpha",
             "body : NOT alpha",
